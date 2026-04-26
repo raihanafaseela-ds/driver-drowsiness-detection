@@ -42,4 +42,10 @@ This project detects whether a driver is drowsy using computer vision techniques
 
 🚀 Future Improvements
 - Improve accuracy  
-- Deploy as mobile/web app  
+- Deploy as mobile/web app
+
+ ▶️ How to Run the Project
+1. Install required libraries (opencv, numpy, etc.)
+2. Run the Python file
+3. Allow webcam access
+4. System will detect eye state and alert if drowsy
